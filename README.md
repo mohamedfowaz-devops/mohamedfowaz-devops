@@ -1,20 +1,18 @@
 # Hi, I'm a Cloud & DevOps Engineer 👋
 
-I'm a InfraOps Engineer at Cognizant, interested in AWS, DevOps, infrastructure automation, and cloud operations.
-
-I have experience in cloud infrastructure monitoring and incident management across AWS, Azure, and private cloud environments, along with hands-on AWS and DevOps projects.
+I'm a Devops Engineer at Cognizant, working in AWS cloud infrastructure, CI/CD support, Observability, Cloud Operational activities.
 
 ## 🛠️ Technical Skills
 
 - **Cloud:** AWS, Microsoft Azure
-- **Operating Systems:** Linux, Windows Server
+- **Operating Systems:** Linux
 - **Infrastructure as Code:** Terraform
-- **CI/CD:** Jenkins, Git, GitHub
+- **CI/CD:** Jenkins
 - **Containers:** Docker, Kubernetes
-- **Configuration Management:** Ansible
 - **Monitoring:** Prometheus, Grafana
 - **Scripting:** Shell Scripting, Python Fundamentals
-- **IT Operations:** ServiceNow, Incident Management, Infrastructure Monitoring
+- - **Configuration Management:** Ansible
+- **IT Operations:** ServiceNow, Jira, Incident Management, Infrastructure Monitoring
 
 ## 🚀 Projects
 
